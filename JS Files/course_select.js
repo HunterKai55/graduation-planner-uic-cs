@@ -4,12 +4,33 @@ const STORAGE_KEY = "uicPlan";
 const CATALOG = {
     genEd: [
         { code: "ENGL 161", title: "Academic Writing I", credits: 3 },
+        { code: "MATH 180", title: "Calculus I", credits: 4 },
+        { code: "MATH 181", title: "Calculus II", credits: 4 },
+        { code: "MATH 210", title: "Calculus III", credits: 4 },
+        { code: "IE 342", title: "Probability & Stat for Engr", credits: 3 },
+        { code: "BIOS 120", title: "Population & Communities", credits: 4 },
+        { code: "BIOS 110", title: "Biology of Cells and Organisms", credits: 4 },
+        { code: "EAES 111", title: "Earth, Energy, Enviroment", credits: 4 },
         { code: "PSCH 100", title: "Introduction to Psychology", credits: 4 },
         { code: "HIST 100", title: "Western Civilization to 1650", credits: 3 }
     ],
     engineering: [
+        { code: "CS 111", title: "Program Design I", credits: 3 },
+        { code: "CS 151", title: "Mathematical Foundations of Computing", credits: 3 },
+        { code: "CS 141", title: "Program Design II", credits: 3 },
+        { code: "CS 277", title: "Technical Comm in Comp Sci", credits: 3 },
+        { code: "CS 211", title: "Programming Practicum", credits: 3 },
+        { code: "CS 251", title: "Data Structures", credits: 4 },
+        { code: "CS 261", title: "Machine Organization", credits: 4 },
         { code: "CS 301", title: "Machines and Automation", credits: 3 },
-        { code: "CS 251", title: "Data Structures", credits: 4 }
+        { code: "CS 341", title: "Programming Language Design and Implementation", credits: 3 },
+        { code: "CS 342", title: "Software Design", credits: 3 },
+        { code: "CS 361", title: "System Programming", credits: 4 },
+        { code: "CS 362", title: "Computer Design", credits: 4 },
+        { code: "CS 377", title: "Ethical Issues in Computing", credits: 3 },
+        { code: "CS 401", title: "Data Computer Algorithms I", credits: 3 },
+        { code: "CS 499", title: "Development Seminar", credits: 0 },
+        { code: "CS 422", title: "User Interface Design and Programming", credits: 3 }
     ]
 };
 
